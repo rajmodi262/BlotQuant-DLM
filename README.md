@@ -24,6 +24,14 @@ cd BlotQuant-DLM
 docker compose up
 ```
 
+## How it works inside
+
+```mermaid
+flowchart LR
+  I["Blot picture"] --> Q["Quality check"] --> L["Find lanes and bands"] --> D["Measure darkness"] --> N["Compare with control lane"] --> R["Report"]
+  I --> F["Edit check<br/>ResNet-18 and pixels"] --> R
+```
+
 ## Limits
 
 - **A mark is only a hint.** It does not prove that an image was changed. A person must look at the original.
